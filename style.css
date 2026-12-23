@@ -9,9 +9,11 @@ body>div{
     margin-left: 100px;
 }
 .teh{
-    margin-left: 250px;
     background-color: #f5a46a;
 }
 .kopi{
     background-color: #4b4b4b;
+}
+body>div:nth-child(2){
+        margin-left: 250px;
 }
